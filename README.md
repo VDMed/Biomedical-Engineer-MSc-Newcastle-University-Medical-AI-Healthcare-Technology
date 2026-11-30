@@ -30,12 +30,3 @@ I'm passionate about integrating biomedical engineering, artificial intelligence
 - **Medical AI:** Exploring artificial intelligence applications in healthcare and medical imaging.
 - **Biomedical Engineering:** Exploring medical devices, biomaterials and healthcare technologies.
 
-### 🎯 My Career Goal
-
-To contribute to the development of advanced healthcare technologies by combining engineering knowledge, research and artificial intelligence.
-
-### 🤝 Let's Connect
-
-I'm always interested in learning, collaborating and exploring opportunities in Biomedical Engineering, Medical AI and Healthcare Innovation.
-
-**Keep Learning | Keep Exploring | Keep Innovating**
