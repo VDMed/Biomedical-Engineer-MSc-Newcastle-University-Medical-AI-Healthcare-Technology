@@ -1,4 +1,3 @@
-# Biomedical-Engineer-MSc-Newcastle-University-Medical-AI-Healthcare-Technology
 # 👋 Hi, I'm Vishnu D A
 
 ### Biomedical Engineer | Medical AI | Healthcare Technology
