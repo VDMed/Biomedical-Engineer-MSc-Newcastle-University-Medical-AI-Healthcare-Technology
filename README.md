@@ -28,8 +28,6 @@ I'm passionate about integrating biomedical engineering, artificial intelligence
 - Healthcare Innovation
 
 ### 🚀 Research & Projects
-
-- **PEEK Orthopaedic Implants:** Research into PEEK-based orthopaedic devices and medical device safety using FDA MAUDE database reports.
 - **Medical AI:** Exploring artificial intelligence applications in healthcare and medical imaging.
 - **Biomedical Engineering:** Exploring medical devices, biomaterials and healthcare technologies.
 
